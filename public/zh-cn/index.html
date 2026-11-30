@@ -36,7 +36,7 @@
     } catch (e) {}
   })();
 </script>
-<meta name="description" content="免费的 AWS Lightsail 流量计算器。同地区、同套餐的实例共用流量池：填入本月已用流量，就能看到剩余额度、月底会不会超额、要多付多少，以及加几台 IPv6 实例最省钱。">
+<meta name="description" content="免费的 AWS Lightsail 流量计算器，给担心超额账单的人：同地区、同套餐实例共用流量池，填入本月用量，就能算出剩余额度、超额费用和最省钱的 IPv6 实例数。">
 <meta name="keywords" content="AWS Lightsail, Lightsail 流量, Lightsail 超额, 流量池, 流量计算器, Lightsail 价格, IPv6 实例, VPS 流量费用, AWS 账单">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="application-name" content="AWS Lightsail 省钱计算器">
@@ -72,11 +72,11 @@
 <link rel="sitemap" type="application/xml" href="https://ls.1ms.dog/sitemap.xml">
 <!-- SITE:END -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"AWS Lightsail 省钱计算器","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"免费的 AWS Lightsail 流量计算器。同地区、同套餐的实例共用流量池：填入本月已用流量，就能看到剩余额度、月底会不会超额、要多付多少，以及加几台 IPv6 实例最省钱。","inLanguage":"zh-CN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Used and remaining transfer allowance","Month-end usage forecast","Cheapest scale-up plan","Prices for 19 AWS regions","Data stored only in the browser"],"url":"https://ls.1ms.dog/zh-cn/"},{"@type":"FAQPage","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"入站流量也算额度吗？","acceptedAnswer":{"@type":"Answer","text":"入站和出站流量都算进额度"}},{"@type":"Question","name":"入站流量要收费吗？","acceptedAnswer":{"@type":"Answer","text":"超额只收出站费用，入站永远免费"}},{"@type":"Question","name":"超额怎么收费？","acceptedAnswer":{"@type":"Answer","text":"看地区：超出流量池的出站流量，每 GB $0.09–$0.17。计算器按你选的地区价格算。"}},{"@type":"Question","name":"哪些实例能合用额度？","acceptedAnswer":{"@type":"Answer","text":"只有同地区、同套餐的实例能合用额度；同套餐的双栈和 IPv6-only 实例也能合用"}},{"@type":"Question","name":"关机的实例还收费吗？","acceptedAnswer":{"@type":"Answer","text":"按小时计费，关机也照常收费，删除实例才停止"}},{"@type":"Question","name":"新加实例能抵掉已经产生的超额吗？","acceptedAnswer":{"@type":"Answer","text":"已经产生的超额，新加实例也抵不掉，要在额度用完前加"}},{"@type":"Question","name":"删掉重建能清零用量吗？","acceptedAnswer":{"@type":"Answer","text":"删掉再重建，本月已用流量不会清零"}},{"@type":"Question","name":"内网流量收费吗？","acceptedAnswer":{"@type":"Answer","text":"同地区内走私有 IP 的流量：算进额度，但超额也不收费"}},{"@type":"Question","name":"估算准不准？","acceptedAnswer":{"@type":"Answer","text":"按 1 TB = 1024 GB、UTC 自然月估算，实际以 AWS 账单为准"}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"AWS Lightsail 省钱计算器","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"免费的 AWS Lightsail 流量计算器，给担心超额账单的人：同地区、同套餐实例共用流量池，填入本月用量，就能算出剩余额度、超额费用和最省钱的 IPv6 实例数。","inLanguage":"zh-CN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Used and remaining transfer allowance","Month-end usage forecast","Cheapest scale-up plan","Prices for 19 AWS regions","Data stored only in the browser"],"url":"https://ls.1ms.dog/zh-cn/"},{"@type":"FAQPage","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"入站流量也算额度吗？","acceptedAnswer":{"@type":"Answer","text":"入站和出站流量都算进额度"}},{"@type":"Question","name":"入站流量要收费吗？","acceptedAnswer":{"@type":"Answer","text":"超额只收出站费用，入站永远免费"}},{"@type":"Question","name":"超额怎么收费？","acceptedAnswer":{"@type":"Answer","text":"看地区：超出流量池的出站流量，每 GB $0.09–$0.17。计算器按你选的地区价格算。"}},{"@type":"Question","name":"哪些实例能合用额度？","acceptedAnswer":{"@type":"Answer","text":"只有同地区、同套餐的实例能合用额度；同套餐的双栈和 IPv6-only 实例也能合用"}},{"@type":"Question","name":"关机的实例还收费吗？","acceptedAnswer":{"@type":"Answer","text":"按小时计费，关机也照常收费，删除实例才停止"}},{"@type":"Question","name":"新加实例能抵掉已经产生的超额吗？","acceptedAnswer":{"@type":"Answer","text":"已经产生的超额，新加实例也抵不掉，要在额度用完前加"}},{"@type":"Question","name":"删掉重建能清零用量吗？","acceptedAnswer":{"@type":"Answer","text":"删掉再重建，本月已用流量不会清零"}},{"@type":"Question","name":"内网流量收费吗？","acceptedAnswer":{"@type":"Answer","text":"同地区内走私有 IP 的流量：算进额度，但超额也不收费"}},{"@type":"Question","name":"估算准不准？","acceptedAnswer":{"@type":"Answer","text":"按 1 TB = 1024 GB、UTC 自然月估算，实际以 AWS 账单为准"}}]}]}
 </script>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <!-- APP:BEGIN (written by scripts/build.mjs) -->
-<script defer src="../assets/js/app.e5d315c334.js"></script>
+<script defer src="../assets/js/app.a112ddb7ce.js"></script>
 <!-- APP:END -->
 <style>
 /* CSS:BEGIN */

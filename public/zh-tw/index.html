@@ -36,7 +36,7 @@
     } catch (e) {}
   })();
 </script>
-<meta name="description" content="免費的 AWS Lightsail 流量計算機。同區域、同方案的執行個體共用流量池：填入本月已用流量，就能看到剩餘額度、月底會不會超額、要多付多少，以及加幾台 IPv6 執行個體最省錢。">
+<meta name="description" content="免費的 AWS Lightsail 流量計算機，給擔心超額帳單的人：同區域、同方案執行個體共用流量池，填入本月用量，算出剩餘額度、超額費用和最省的 IPv6 執行個體數。">
 <meta name="keywords" content="AWS Lightsail, Lightsail 流量, Lightsail 超額, 流量池, 流量計算器, Lightsail 價格, IPv6 執行個體, VPS 流量費用, AWS 帳單">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="application-name" content="AWS Lightsail 省錢計算機">
@@ -72,11 +72,11 @@
 <link rel="sitemap" type="application/xml" href="https://ls.1ms.dog/sitemap.xml">
 <!-- SITE:END -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"AWS Lightsail 省錢計算機","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"免費的 AWS Lightsail 流量計算機。同區域、同方案的執行個體共用流量池：填入本月已用流量，就能看到剩餘額度、月底會不會超額、要多付多少，以及加幾台 IPv6 執行個體最省錢。","inLanguage":"zh-TW","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Used and remaining transfer allowance","Month-end usage forecast","Cheapest scale-up plan","Prices for 19 AWS regions","Data stored only in the browser"],"url":"https://ls.1ms.dog/zh-tw/"},{"@type":"FAQPage","inLanguage":"zh-TW","mainEntity":[{"@type":"Question","name":"入站流量也算額度嗎？","acceptedAnswer":{"@type":"Answer","text":"入站和出站流量都會算進額度"}},{"@type":"Question","name":"入站流量要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"超額只收出站費用，入站永遠免費"}},{"@type":"Question","name":"超額怎麼收費？","acceptedAnswer":{"@type":"Answer","text":"依區域而定：超出流量池的出站流量，每 GB $0.09–$0.17。計算機會用你選的區域價格。"}},{"@type":"Question","name":"哪些執行個體能合用額度？","acceptedAnswer":{"@type":"Answer","text":"只有同區域、同方案的執行個體能合用額度；同方案的雙堆疊和 IPv6-only 執行個體也能合用"}},{"@type":"Question","name":"關機的執行個體還會收費嗎？","acceptedAnswer":{"@type":"Answer","text":"按小時計費，關機一樣收費，刪除執行個體才會停止"}},{"@type":"Question","name":"新加執行個體能抵掉已經產生的超額嗎？","acceptedAnswer":{"@type":"Answer","text":"已經產生的超額，新加執行個體也抵不掉，要在額度用完前加"}},{"@type":"Question","name":"刪掉重建能讓用量歸零嗎？","acceptedAnswer":{"@type":"Answer","text":"刪掉再重建，本月已用流量不會歸零"}},{"@type":"Question","name":"內網流量要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"同區域內走私有 IP 的流量：會算進額度，但超額也不收費"}},{"@type":"Question","name":"估算準不準？","acceptedAnswer":{"@type":"Answer","text":"以 1 TB = 1024 GB、UTC 自然月估算，實際以 AWS 帳單為準"}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"AWS Lightsail 省錢計算機","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"免費的 AWS Lightsail 流量計算機，給擔心超額帳單的人：同區域、同方案執行個體共用流量池，填入本月用量，算出剩餘額度、超額費用和最省的 IPv6 執行個體數。","inLanguage":"zh-TW","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Used and remaining transfer allowance","Month-end usage forecast","Cheapest scale-up plan","Prices for 19 AWS regions","Data stored only in the browser"],"url":"https://ls.1ms.dog/zh-tw/"},{"@type":"FAQPage","inLanguage":"zh-TW","mainEntity":[{"@type":"Question","name":"入站流量也算額度嗎？","acceptedAnswer":{"@type":"Answer","text":"入站和出站流量都會算進額度"}},{"@type":"Question","name":"入站流量要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"超額只收出站費用，入站永遠免費"}},{"@type":"Question","name":"超額怎麼收費？","acceptedAnswer":{"@type":"Answer","text":"依區域而定：超出流量池的出站流量，每 GB $0.09–$0.17。計算機會用你選的區域價格。"}},{"@type":"Question","name":"哪些執行個體能合用額度？","acceptedAnswer":{"@type":"Answer","text":"只有同區域、同方案的執行個體能合用額度；同方案的雙堆疊和 IPv6-only 執行個體也能合用"}},{"@type":"Question","name":"關機的執行個體還會收費嗎？","acceptedAnswer":{"@type":"Answer","text":"按小時計費，關機一樣收費，刪除執行個體才會停止"}},{"@type":"Question","name":"新加執行個體能抵掉已經產生的超額嗎？","acceptedAnswer":{"@type":"Answer","text":"已經產生的超額，新加執行個體也抵不掉，要在額度用完前加"}},{"@type":"Question","name":"刪掉重建能讓用量歸零嗎？","acceptedAnswer":{"@type":"Answer","text":"刪掉再重建，本月已用流量不會歸零"}},{"@type":"Question","name":"內網流量要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"同區域內走私有 IP 的流量：會算進額度，但超額也不收費"}},{"@type":"Question","name":"估算準不準？","acceptedAnswer":{"@type":"Answer","text":"以 1 TB = 1024 GB、UTC 自然月估算，實際以 AWS 帳單為準"}}]}]}
 </script>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <!-- APP:BEGIN (written by scripts/build.mjs) -->
-<script defer src="../assets/js/app.e5d315c334.js"></script>
+<script defer src="../assets/js/app.a112ddb7ce.js"></script>
 <!-- APP:END -->
 <style>
 /* CSS:BEGIN */

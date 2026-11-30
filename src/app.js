@@ -79,7 +79,7 @@
      
       nodes: "流量实例", share: "同地区、同套餐的实例共用一个流量池。流量实例选 IPv6-only，比带公网 IPv4 的便宜。", nodeAdd: "现在加 1 台：+{a} 额度 · {c}（按到月底的时长计费）", add: "加一台流量实例",
       nStart: "开通", nEnd: "删除（还在运行就留空）", planned: "计划中", gone: "已删除", dec: "减少", inc: "增加", count: "台数", del: "删除",
-      seoDesc: "免费的 AWS Lightsail 流量计算器。同地区、同套餐的实例共用流量池：填入本月已用流量，就能看到剩余额度、月底会不会超额、要多付多少，以及加几台 IPv6 实例最省钱。", seoKw: "AWS Lightsail, Lightsail 流量, Lightsail 超额, 流量池, 流量计算器, Lightsail 价格, IPv6 实例, VPS 流量费用, AWS 账单",
+      seoDesc: "免费的 AWS Lightsail 流量计算器，给担心超额账单的人：同地区、同套餐实例共用流量池，填入本月用量，就能算出剩余额度、超额费用和最省钱的 IPv6 实例数。", seoKw: "AWS Lightsail, Lightsail 流量, Lightsail 超额, 流量池, 流量计算器, Lightsail 价格, IPv6 实例, VPS 流量费用, AWS 账单",
 secCalc: "计算", secData: "数据",
 
       cT: "清空全部数据？", cB: "实例、已用流量和设置都会恢复默认，清空后找不回来。需要的话，先在高级设置里导出备份。", cancel: "取消", clear: "清空",
@@ -121,7 +121,7 @@ secCalc: "计算", secData: "数据",
      
       nodes: "流量執行個體", share: "同區域、同方案的執行個體共用一個流量池。流量執行個體選 IPv6-only，比附公用 IPv4 的便宜。", nodeAdd: "現在加 1 台：+{a} 額度 · {c}（依到月底的時數計費）", add: "加一台流量執行個體",
       nStart: "建立", nEnd: "刪除（還在執行就留空）", planned: "規劃中", gone: "已刪除", dec: "減少", inc: "增加", count: "台數", del: "刪除",
-      seoDesc: "免費的 AWS Lightsail 流量計算機。同區域、同方案的執行個體共用流量池：填入本月已用流量，就能看到剩餘額度、月底會不會超額、要多付多少，以及加幾台 IPv6 執行個體最省錢。", seoKw: "AWS Lightsail, Lightsail 流量, Lightsail 超額, 流量池, 流量計算器, Lightsail 價格, IPv6 執行個體, VPS 流量費用, AWS 帳單",
+      seoDesc: "免費的 AWS Lightsail 流量計算機，給擔心超額帳單的人：同區域、同方案執行個體共用流量池，填入本月用量，算出剩餘額度、超額費用和最省的 IPv6 執行個體數。", seoKw: "AWS Lightsail, Lightsail 流量, Lightsail 超額, 流量池, 流量計算器, Lightsail 價格, IPv6 執行個體, VPS 流量費用, AWS 帳單",
 secCalc: "計算", secData: "資料",
 
       cT: "清除所有資料？", cB: "執行個體、已用流量和設定都會恢復預設，清除後無法復原。需要的話，請先在進階設定匯出備份。", cancel: "取消", clear: "清除",
@@ -163,7 +163,7 @@ secCalc: "計算", secData: "資料",
      
       nodes: "Traffic instances", share: "Instances with the same bundle in the same region share one pool. Traffic instances are IPv6-only, which costs less than public IPv4.", nodeAdd: "Add 1 now: +{a} allowance · {c} (prorated to month end)", add: "Add traffic instance",
       nStart: "Created", nEnd: "Deleted (leave blank if running)", planned: "Planned", gone: "Deleted", dec: "Decrease", inc: "Increase", count: "Count", del: "Remove",
-      seoDesc: "Free AWS Lightsail data transfer calculator. Instances with the same bundle in one region share an allowance pool. Enter this month’s usage to see what’s left, whether you’ll pay overage, and how many IPv6 instances to add to pay the least.",
+      seoDesc: "Free AWS Lightsail data transfer calculator for those worried about overage bills: see the shared pool’s remainder, the extra cost, and the cheapest IPv6 fix.",
 secCalc: "Calculation", secData: "Data",
 
       cT: "Clear all data?", cB: "Instances, usage and settings go back to defaults, and this can’t be undone. Export a backup in Advanced settings first if you need one.", cancel: "Cancel", clear: "Clear",
@@ -205,7 +205,7 @@ secCalc: "Calculation", secData: "Data",
      
       nodes: "追加インスタンス", share: "同じリージョン・同じプランなら枠を合算できます。追加分は IPv6-only にすると、パブリック IPv4 付きより安く済みます。", nodeAdd: "今 1 台足すと：枠 +{a} · {c}（月末まで按分）", add: "追加インスタンスを足す",
       nStart: "作成", nEnd: "削除（稼働中なら空欄）", planned: "予定", gone: "削除済み", dec: "減らす", inc: "増やす", count: "台数", del: "削除",
-      seoDesc: "無料の AWS Lightsail 転送量計算ツール。同じリージョン・同じプランのインスタンスは転送量の枠を合算できます。今月の使用量を入れるだけで、残りの枠、月末に超過するか、IPv6 インスタンスを何台足すと一番安いかがわかります。", seoKw: "AWS Lightsail, Lightsail 転送量, Lightsail 超過料金, データ転送, 転送量計算, Lightsail 料金, IPv6, VPS",
+      seoDesc: "無料の AWS Lightsail 転送量計算ツール。超過料金が心配な人向け：同じリージョン・同じプランのインスタンスは枠を共有。今月の使用量を入れると残りの枠、超過料金、一番安い IPv6 インスタンスの台数がわかります。", seoKw: "AWS Lightsail, Lightsail 転送量, Lightsail 超過料金, データ転送, 転送量計算, Lightsail 料金, IPv6, VPS",
 secCalc: "計算", secData: "データ",
 
       cT: "全データを消去しますか？", cB: "インスタンス、使用量、設定がすべて初期状態に戻ります。元には戻せません。必要なら先に詳細設定からバックアップを書き出してください。", cancel: "キャンセル", clear: "消去",
@@ -247,7 +247,7 @@ secCalc: "計算", secData: "データ",
      
       nodes: "트래픽 인스턴스", share: "같은 리전·같은 플랜이면 한도를 함께 써요. 트래픽 인스턴스는 IPv6-only라 퍼블릭 IPv4보다 저렴해요.", nodeAdd: "지금 1대 추가: 한도 +{a} · {c} (월말까지 시간 비례)", add: "트래픽 인스턴스 추가",
       nStart: "생성", nEnd: "삭제 (실행 중이면 비워 두기)", planned: "예정", gone: "삭제됨", dec: "줄이기", inc: "늘리기", count: "대수", del: "삭제",
-      seoDesc: "무료 AWS Lightsail 전송량 계산기. 같은 리전·같은 플랜의 인스턴스는 전송량 한도를 함께 씁니다. 이번 달 사용량만 넣으면 남은 한도, 초과 요금 여부, IPv6 인스턴스를 몇 대 더해야 가장 싼지 알려 줍니다.", seoKw: "AWS Lightsail, Lightsail 데이터 전송, Lightsail 초과 요금, 전송량 계산기, Lightsail 요금, IPv6 인스턴스, VPS",
+      seoDesc: "무료 AWS Lightsail 전송량 계산기. 초과 요금이 걱정되는 분들을 위한 도구로, 같은 리전·같은 플랜 인스턴스가 한도를 함께 씁니다. 이번 달 사용량을 넣으면 남은 한도, 초과 요금, 가장 싼 IPv6 인스턴스 수를 보여 줍니다.", seoKw: "AWS Lightsail, Lightsail 데이터 전송, Lightsail 초과 요금, 전송량 계산기, Lightsail 요금, IPv6 인스턴스, VPS",
 secCalc: "계산", secData: "데이터",
 
       cT: "모든 데이터를 지울까요?", cB: "인스턴스, 사용량, 설정이 모두 기본값으로 돌아가며 되돌릴 수 없어요. 필요하면 먼저 고급 설정에서 백업을 내보내세요.", cancel: "취소", clear: "지우기",
@@ -289,7 +289,7 @@ secCalc: "계산", secData: "데이터",
      
       nodes: "Instancias de tráfico", share: "Las instancias con el mismo plan en la misma región comparten una sola cuota. Las de tráfico son solo IPv6 (IPv6-only), más baratas que con IPv4 pública.", nodeAdd: "Añade 1 ahora: +{a} de cuota · {c} (prorrateado hasta fin de mes)", add: "Añadir instancia de tráfico",
       nStart: "Creada", nEnd: "Eliminada (vacío si sigue activa)", planned: "Prevista", gone: "Eliminada", dec: "Restar", inc: "Sumar", count: "Cantidad", del: "Quitar",
-      seoDesc: "Calculadora gratuita de transferencia de datos de AWS Lightsail. Las instancias con el mismo plan en una región comparten la cuota. Escribe el uso de este mes y verás cuánto te queda, si pagarás exceso y cuántas instancias IPv6 añadir para pagar lo mínimo.", seoKw: "AWS Lightsail, transferencia de datos Lightsail, exceso Lightsail, calculadora, precios Lightsail, instancia IPv6, VPS",
+      seoDesc: "Calculadora gratuita de transferencia de datos de AWS Lightsail para quien teme pasarse de la cuota: lo que queda del grupo compartido, el coste extra y la solución IPv6 más barata.", seoKw: "AWS Lightsail, transferencia de datos Lightsail, exceso Lightsail, calculadora, precios Lightsail, instancia IPv6, VPS",
 secCalc: "Cálculo", secData: "Datos",
 
       cT: "¿Borrar todos los datos?", cB: "Las instancias, el uso y los ajustes vuelven a sus valores iniciales, y no se puede deshacer. Si lo necesitas, exporta antes una copia en Ajustes avanzados.", cancel: "Cancelar", clear: "Borrar",
@@ -331,7 +331,7 @@ secCalc: "Cálculo", secData: "Datos",
      
       nodes: "Instances de trafic", share: "Les instances du même forfait dans la même région partagent un seul quota. Les instances de trafic sont en IPv6 uniquement (IPv6-only), moins chères qu’avec une IPv4 publique.", nodeAdd: "En ajouter 1 maintenant : +{a} de quota · {c} (au prorata jusqu’à la fin du mois)", add: "Ajouter une instance de trafic",
       nStart: "Créée", nEnd: "Supprimée (vide si active)", planned: "Prévue", gone: "Supprimée", dec: "Moins", inc: "Plus", count: "Nombre", del: "Retirer",
-      seoDesc: "Calculateur gratuit du transfert de données AWS Lightsail. Les instances du même forfait dans une région partagent un quota. Saisissez votre consommation du mois pour voir ce qui reste, si vous paierez un dépassement et combien d’instances IPv6 ajouter pour payer le moins possible.", seoKw: "AWS Lightsail, transfert de données Lightsail, dépassement Lightsail, calculateur, tarifs Lightsail, instance IPv6, VPS",
+      seoDesc: "Calculateur gratuit du transfert de données AWS Lightsail pour qui craint un dépassement : voyez ce qu’il reste du quota partagé, le coût en plus et la solution IPv6 la moins chère.", seoKw: "AWS Lightsail, transfert de données Lightsail, dépassement Lightsail, calculateur, tarifs Lightsail, instance IPv6, VPS",
 secCalc: "Calcul", secData: "Données",
 
       cT: "Effacer toutes les données ?", cB: "Les instances, la consommation et les réglages reviennent aux valeurs par défaut, sans retour possible. Exportez d’abord une sauvegarde dans les Réglages avancés si besoin.", cancel: "Annuler", clear: "Effacer",
@@ -373,7 +373,7 @@ secCalc: "Calcul", secData: "Données",
      
       nodes: "Traffic-Instanzen", share: "Instanzen mit demselben Tarif in derselben Region teilen sich ein Kontingent. Traffic-Instanzen laufen nur mit IPv6 (IPv6-only) und kosten weniger als mit öffentlicher IPv4.", nodeAdd: "Jetzt 1 hinzufügen: +{a} Kontingent · {c} (anteilig bis Monatsende)", add: "Traffic-Instanz hinzufügen",
       nStart: "Erstellt", nEnd: "Gelöscht (leer, wenn sie läuft)", planned: "Geplant", gone: "Gelöscht", dec: "Weniger", inc: "Mehr", count: "Anzahl", del: "Entfernen",
-      seoDesc: "Kostenloser Traffic-Rechner für AWS Lightsail. Instanzen mit demselben Tarif in einer Region teilen sich ein Traffic-Kontingent. Trag den Verbrauch dieses Monats ein und sieh, was übrig bleibt, ob Mehrkosten drohen und wie viele IPv6-Instanzen am günstigsten sind.", seoKw: "AWS Lightsail, Lightsail Datentransfer, Lightsail Überziehung, Rechner, Lightsail Preise, IPv6-Instanz, VPS",
+      seoDesc: "Kostenloser Traffic-Rechner für AWS Lightsail, wenn du eine Nachzahlung fürchtest: sieh, was vom gemeinsamen Kontingent übrig ist, die Mehrkosten und die günstigste IPv6-Lösung.", seoKw: "AWS Lightsail, Lightsail Datentransfer, Lightsail Überziehung, Rechner, Lightsail Preise, IPv6-Instanz, VPS",
 secCalc: "Berechnung", secData: "Daten",
 
       cT: "Alle Daten löschen?", cB: "Instanzen, Verbrauch und Einstellungen werden zurückgesetzt. Das lässt sich nicht rückgängig machen. Exportiere bei Bedarf vorher ein Backup in den erweiterten Einstellungen.", cancel: "Abbrechen", clear: "Löschen",
@@ -415,7 +415,7 @@ secCalc: "Berechnung", secData: "Daten",
      
       nodes: "Instâncias de tráfego", share: "Instâncias com o mesmo plano na mesma região dividem uma única franquia. As de tráfego são só IPv6 (IPv6-only), mais baratas que com IPv4 público.", nodeAdd: "Adicionar 1 agora: +{a} de franquia · {c} (proporcional até o fim do mês)", add: "Adicionar instância de tráfego",
       nStart: "Criada", nEnd: "Excluída (vazio se ainda estiver ativa)", planned: "Planejada", gone: "Excluída", dec: "Diminuir", inc: "Aumentar", count: "Quantidade", del: "Remover",
-      seoDesc: "Calculadora gratuita de tráfego do AWS Lightsail. Instâncias com o mesmo plano em uma região dividem a franquia. Informe o uso deste mês e veja quanto resta, se vai pagar excedente e quantas instâncias IPv6 adicionar para pagar o mínimo.", seoKw: "AWS Lightsail, transferência de dados Lightsail, excedente Lightsail, calculadora, preços Lightsail, instância IPv6, VPS",
+      seoDesc: "Calculadora gratuita de tráfego do AWS Lightsail para quem teme excedente na fatura: veja o que resta da franquia compartilhada, o custo extra e a solução IPv6 mais barata.", seoKw: "AWS Lightsail, transferência de dados Lightsail, excedente Lightsail, calculadora, preços Lightsail, instância IPv6, VPS",
 secCalc: "Cálculo", secData: "Dados",
 
       cT: "Apagar todos os dados?", cB: "Instâncias, uso e configurações voltam ao padrão, e não dá para desfazer. Se precisar, exporte antes um backup em Configurações avançadas.", cancel: "Cancelar", clear: "Apagar",
@@ -457,7 +457,7 @@ secCalc: "Cálculo", secData: "Dados",
      
       nodes: "Инстансы под трафик", share: "Инстансы на одном тарифе в одном регионе делят общий лимит. Инстансы под трафик работают только по IPv6 (IPv6-only) и стоят дешевле, чем с публичным IPv4.", nodeAdd: "Добавить 1 сейчас: +{a} лимита · {c} (пропорционально до конца месяца)", add: "Добавить инстанс под трафик",
       nStart: "Создан", nEnd: "Удалён (пусто, если работает)", planned: "План", gone: "Удалён", dec: "Меньше", inc: "Больше", count: "Количество", del: "Убрать",
-      seoDesc: "Бесплатный калькулятор трафика AWS Lightsail. Инстансы на одном тарифе в регионе делят общий лимит. Введите расход за месяц и узнайте, сколько осталось, будет ли перерасход и сколько IPv6-инстансов добавить, чтобы платить меньше всего.", seoKw: "AWS Lightsail, трафик Lightsail, превышение Lightsail, калькулятор трафика, цены Lightsail, IPv6-инстанс, VPS",
+      seoDesc: "Бесплатный калькулятор трафика AWS Lightsail для тех, кто боится перерасхода: введите расход за месяц и увидите остаток общего лимита, доплату и самый дешёвый вариант с IPv6.", seoKw: "AWS Lightsail, трафик Lightsail, превышение Lightsail, калькулятор трафика, цены Lightsail, IPv6-инстанс, VPS",
 secCalc: "Расчёт", secData: "Данные",
 
       cT: "Удалить все данные?", cB: "Инстансы, расход и настройки вернутся к значениям по умолчанию. Отменить это нельзя. При необходимости сначала экспортируйте резервную копию в дополнительных настройках.", cancel: "Отмена", clear: "Удалить",
