@@ -58,7 +58,7 @@ The site is the `public/` folder; any static host works. Ready-made setups:
 
 - **Cloudflare Workers (static assets).** `wrangler.toml` serves `public/` with no Worker script. Connect the repository in the Cloudflare dashboard (build command empty, deploy command `npx wrangler deploy`), or run `npx wrangler deploy` yourself.
 - **Docker.** `Dockerfile` builds an nginx image with `nginx.conf`. `.github/workflows/docker.yml` publishes it for amd64 and arm64 on every push to `main` and on `v*` tags. It needs a repository secret named `DOCKERHUB_TOKEN` (a Docker Hub access token). Set `DOCKERHUB_USERNAME` too when you push to your own Docker Hub account. Without the token the workflow only prints a warning.
-- **Vercel, Netlify, GitHub Pages.** `vercel.json`, `netlify.toml` and `.github/workflows/pages.yml` (manual) are included.
+- **Vercel, Netlify.** `vercel.json` and `netlify.toml` are included.
 
 Cache and CORS headers are set in three places that must agree: `public/_headers` (Cloudflare, Netlify), `nginx.conf` (Docker) and `vercel.json`.
 

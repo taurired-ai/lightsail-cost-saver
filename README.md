@@ -217,7 +217,6 @@ docs/                             README preview screenshots, design.md (why the
 AGENTS.md                         how to build, test and deploy, for people and AI agents
 Dockerfile, nginx.conf            container image
 .github/workflows/docker.yml      builds and pushes the Docker Hub image
-.github/workflows/pages.yml       optional GitHub Pages deployment
 wrangler.toml, vercel.json, netlify.toml
 ```
 

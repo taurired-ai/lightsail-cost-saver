@@ -217,7 +217,6 @@ docs/                             README 预览截图，design.md（技术设计
 AGENTS.md                         构建、测试、部署说明，写给人和 AI 代理
 Dockerfile, nginx.conf            容器镜像
 .github/workflows/docker.yml      构建并推送 Docker Hub 镜像
-.github/workflows/pages.yml       可选的 GitHub Pages 部署
 wrangler.toml, vercel.json, netlify.toml
 ```
 
